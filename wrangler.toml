@@ -1,0 +1,17 @@
+name = "stud4you-api"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nexus-db"
+database_id = "YOUR_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "UPLOADS"
+bucket_name = "stud4you-uploads"
+
+[vars]
+# Override in production with: npx wrangler secret put STUD4YOU_SECRET_KEY
+STUD4YOU_SECRET_KEY = "change_me_in_production"
+CORS_ORIGIN = "*"
